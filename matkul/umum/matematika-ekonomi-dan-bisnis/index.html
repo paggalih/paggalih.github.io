@@ -865,23 +865,82 @@ graph TD
         <div class="section-title">
           <h2>Pertemuan 11</h2>
         </div>
-        <div class="trigger">
-<strong>Analogi Kelas Kursi Pesawat:</strong>
-Bayangkan Anda sedang melihat pilihan tiket pesawat: "Ekonomi" (1), "Bisnis" (2), dan "Kelas Satu" (3). Tingkatan ini memiliki urutan (1 &lt; 2 &lt; 3), tetapi jarak antara Ekonomi ke Bisnis tidak pasti sama dengan jarak Bisnis ke Kelas Satu.
-<br>
-Jika kita ingin memprediksi probabilitas seseorang memilih kelas tiket tersebut berdasarkan pendapatan (X1) dan frekuensi terbang (X2), kita tidak bisa menggunakan regresi linear biasa (OLS) karena jarak antar kelas tidak setara. Di sinilah Ordered Logit (berasumsi distribusi logistik) dan Ordered Probit (berasumsi distribusi normal) digunakan.
+        <div class="trigger text-center">
+          <a class="link-video" href="">Video#</a>
+
         </div>
         <div class="mermaid text-center">
 graph TD
-    A["Mulai"] --> B["Pilih Variabel Dependen Ordinal (Y)"]
-    B --> C["Pilih Variabel Independen (X)"]
-    C --> D["Estimasi Model Ordered Logit/Probit di EViews"]
-    D --> E["Uji Proportional Odds / Parallel Lines"]
-    E --> F{"Apakah Asumsi Terpenuhi?"}
-    F -- "Ya" --> G["Interpretasi Cumulative Odds Ratio dan Koefisien"]
-    F -- "Tidak" --> H["Ganti ke Model Generalized Ordered Logit"]
-    G --> I["Selesai"]
-    H --> I
+    A["Practice Problem"] --> B["
+          Find and classify the stationary points
+          of the following functions. Hence sketch their
+          graphs.
+          (a) $y = 3x^2 +12x -35$
+          (b) $y = 2x^3 +15x^2 -36x +27$
+          "]
+          B-->C["
+          A firm’s short-run production function is
+          given by 
+          $Q = 300L^2 -L^4$
+          where L denotes the number of workers. 
+          Find the size of the workforce that maximises
+          the average product of labour and verify that
+          at this value of $MP_L = AP_L$
+          "]
+          C-->D["
+          The demand equation of a good is given by
+          $P + 2Q = 20$
+          and the total cost function is
+          $Q^3 -8Q^2 +20Q + 2$
+          (a) Find the level of output that maximises
+          total revenue.
+          (b) Find the maximum profit and the value of 
+          Q at which it is achieved. Verify that, at
+          this value of Q, MR = MC.
+          "]
+          D-->E["
+          The total cost function of a good is given by
+          $TC = Q^2 + 3Q + 36$
+          Calculate the level of output that minimises 
+          average cost. Find AC and MC at this value of Q. 
+          What do you observe?
+          "]
+          E-->F["
+          The supply and demand equations of a good are
+          given by 
+          $P = \frac{1}{2}Q_S + 25$
+          and 
+          $P = -2QD + 50$ respectively.
+          The government decides to impose a tax, t, 
+          per unit. Find the value of t which maximises
+          the government’s total tax revenue on the 
+          assumption that equilibrium conditions prevail
+          in the market.
+          "]
+          F-->G["
+          A firm has the possibility of charging different
+          prices in its domestic and foreign markets. The
+          corresponding demand equations are given by
+          $Q_1 = 300 -P1$
+          $Q_2 = 400 -2P_2$
+          The total cost function is
+          $TC = 5000 +100Q$ where $Q = Q_1 + Q_2$. 
+          Determine the prices (in dollars) that the firm
+          should charge to maximise profits
+          (a) with price discrimination;
+          (b) without price discrimination.
+          "]
+          G-->H["
+          Differentiate
+          (a) $y = e^{3x}$  (b) $y = e^{-x}$
+          (c) $y = \ln 3x$  (d) $y = \ln 51234x$
+          "]
+          H-->I["
+          Differentiate
+          (a) $y = x^3e^{2x}$  
+          (b) $y = \ln (x^2 +x +1)$
+          (c) $y = \dfrac{e^{3x}}{x^2 +2}$
+          "]
         </div>
         
       </div>
