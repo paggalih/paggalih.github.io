@@ -3361,13 +3361,13 @@ flowchart TD
     Dalam penelitian ekonomi dan bisnis, keputusan agen ekonomi sering kali berupa pilihan diskrit yang bersifat nominal (tidak berjenjang), seperti pemilihan moda transportasi, instrumen investasi, atau saluran pemasaran. Ketika variabel dependen \(Y\) memiliki \(J\) kategori nominal (\(j = 0, 1, 2, \dots, J-1\)) dengan \(j = 0\) sebagai <strong>kategori referensi (<em>base outcome</em>)</strong>, probabilitas individu \(i\) memilih kategori \(j\) dirumuskan sebagai:
   </p>
 
-  $$P(Y_i = j \mid \mathbf{X}_i) = \frac{\exp(\mathbf{X}_i'\boldsymbol{\beta}_j)}{1 + \sum_{k=1}^{J-1} \exp(\mathbf{X}_i'\boldsymbol{\beta}_k)}, \quad j = 1, 2, \dots, J-1$$
+  $$P(Y_i = j \mid \mathbf{X}_i) = \frac{\exp(\mathbf{X}_i'\beta_j)}{1 + \sum_{k=1}^{J-1} \exp(\mathbf{X}_i\beta_k)}, \quad j = 1, 2, \dots, J-1$$
 
   <p>
     Sementara itu, probabilitas untuk kategori referensi (\(j = 0\)) adalah:
   </p>
 
-  $$P(Y_i = 0 \mid \mathbf{X}_i) = \frac{1}{1 + \sum_{k=1}^{J-1} \exp(\mathbf{X}_i'\boldsymbol{\beta}_k)}$$
+  $$P(Y_i = 0 \mid \mathbf{X}_i) = \frac{1}{1 + \sum_{k=1}^{J-1} \exp(\mathbf{X}_i'\beta_k)}$$
 
   <p>
     Persamaan <em>log-odds</em> (logit) membandingkan probabilitas setiap kategori \(j\) terhadap kategori dasar \(0\):
@@ -3764,19 +3764,21 @@ logl1 = (y=0)*@log(p0) + (y=1)*@log(p1) + (y=2)*@log(p2)</code></pre>
         </div>
         <div class="trigger">
 <strong>Analogi Kelas Kursi Pesawat:</strong>
-Bayangkan Anda sedang melihat pilihan tiket pesawat: "Ekonomi" (1), "Bisnis" (2), dan "Kelas Satu" (3). Tingkatan ini memiliki urutan (1 < 2 < 3), tetapi jarak antara Ekonomi ke Bisnis tidak pasti sama dengan jarak Bisnis ke Kelas Satu.
+Bayangkan Anda sedang melihat pilihan tiket pesawat: "Ekonomi" (1), "Bisnis" (2), dan "Kelas Satu" (3). Tingkatan ini memiliki urutan (1 &lt; 2 &lt; 3), tetapi jarak antara Ekonomi ke Bisnis tidak pasti sama dengan jarak Bisnis ke Kelas Satu.
 <br>
 Jika kita ingin memprediksi probabilitas seseorang memilih kelas tiket tersebut berdasarkan pendapatan (X1) dan frekuensi terbang (X2), kita tidak bisa menggunakan regresi linear biasa (OLS) karena jarak antar kelas tidak setara. Di sinilah Ordered Logit (berasumsi distribusi logistik) dan Ordered Probit (berasumsi distribusi normal) digunakan.
         </div>
         <div class="mermaid text-center">
 graph TD
-    A["Mulai"] --> B["Pilih Variabel Dependen Ordinal (Y)"]
-    B --> C["Pilih Variabel Independen (X)"]
-    C --> D["Estimasi Model Ordered Logit/Probit di EViews"]
+    A["Mulai"] --> B["Tentukan Variabel Dependen Ordinal (Y) 
+          dan Variabel Independen (X)"]
+    B --> D["Estimasi Model Ordered Logit/Probit di EViews"]
     D --> E["Uji Proportional Odds / Parallel Lines"]
     E --> F{"Apakah Asumsi Terpenuhi?"}
-    F -- "Ya" --> G["Interpretasi Cumulative Odds Ratio dan Koefisien"]
-    F -- "Tidak" --> H["Ganti ke Model Generalized Ordered Logit"]
+    F -- "Ya" --> G["Interpretasi Cumulative Odds Ratio 
+          dan Koefisien"]
+    F -- "Tidak" --> H["Ganti ke Model 
+          Generalized Ordered Logit"]
     G --> I["Selesai"]
     H --> I
         </div>
@@ -3806,7 +3808,7 @@ graph TD
         <li><strong>Mencari Cumulative Odds Ratio (Khusus Logit):</strong>
             <ul>
                 <li>Odds ratio adalah nilai eksponensial dari koefisien: \( OR = e^{\beta} \).</li>
-                <li>Di EViews, Anda dapat menghitungnya secara manual dengan perintah <code>scalar or_x1 = @exp(eq_name.@coef(1))</code> pada command window untuk variabel X1 dan <code>scalar or_x2 = @exp(eq_name.@coef(2))</code> untuk X2.</li>
+                <li>Di EViews, Anda dapat menghitungnya secara manual dengan perintah <code class="command-box">scalar or_x1 = @exp(eq_name.@coef(1))</code> pada command window untuk variabel X1 dan <code class="command-box">scalar or_x2 = @exp(eq_name.@coef(2))</code> untuk X2.</li>
             </ul>
         </li>
     </ol>
