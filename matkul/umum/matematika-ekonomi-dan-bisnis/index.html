@@ -950,21 +950,55 @@ graph TD
         <div class="section-title">
           <h2>Pertemuan 12</h2>
         </div>
-        <div class="trigger">
-<strong>Bayangkan Anda sedang mengamati "Perilaku Belanja Online":</strong>
-<br>
-<strong>Censored (Tobit):</strong> Anda mengamati semua orang. Namun, bagi mereka yang tidak belanja sama sekali, nilai belanjanya tercatat sebagai "0". Nilai 0 ini bukan berarti mereka tidak punya keinginan, tapi datanya "tersensor" di batas bawah (Rp0).
-<br>
-<strong>Truncated:</strong> Anda hanya mensurvei orang-orang yang sudah pernah belanja online. Anda membuang semua data orang yang belanjanya 0. Sampel Anda tidak mewakili populasi secara keseluruhan karena "terpotong" di awal.
+        <div class="trigger text-center">
+          <a class="link-video" href="">Video#</a>
+
         </div>
         <div class="mermaid text-center">
 graph TD
-    A["Identifikasi Data: Apakah ada batasan (0 atau nilai tertentu)?"] --> B{"Apakah sampel terbatas?"}
-    B -- "Semua populasi, ada nilai 0/batas" --> C["Gunakan Tobit / Censored Regression"]
-    B -- "Hanya sebagian populasi (yang > 0)" --> D["Gunakan Truncated Regression"]
-    C --> E["Estimasi Maximum Likelihood (MLE)"]
-    D --> E
-    E --> F["Interpretasi Marginal Effects"]
+    A["Practice Problem"] --> B["
+          2. Find expressions for the first-order 
+          partial derivatives for the functions
+          (a) $f(x,y) = 5x^4 - y^2$
+          (b) $f(x,y) = x^2y^3 - 10x$
+          "]
+          B-->C["
+          3. Find expressions for the second-order
+          partial derivatives of the functions
+           (a) $f(x,y) = 5x^4 - y^2$
+          (b) $f(x,y) = x^2y^3 - 10x$
+          "]-->D["
+			4. Find expressions for the partial 
+          derivatives $f_1$, $f_{11}$ and $f_{21}$ in the case when
+          $f(x_1,x_2,x_3) = x_1x_2 + x_1^5 - x_2^2x_3$
+          "]-->E["
+          5. If $z = xy − 5x + 2y$ evaluate
+          $\frac{\partial z}{\partial x}$ and $\frac{\partial z}{\partial y}$
+          at the point (2, 6).
+          (a) Use the small increments formula to
+          estimate the change in $z$ as $x$ decreases 
+          from 2 to 1.9 and $y$ increases from 6 to 6.1.
+          (b) Confirm your estimate of part (a) by 
+          evaluating $z$ at (2, 6) and (1.9, 6.1).
+          "]-->F["
+          1. Given the demand function
+          $Q = 500 − 3P − 2PA + 0.01Y$
+          where $P = 20$, $PA = 30$ and $Y = 5000$, find
+          (a) the price elasticity of demand;
+          (b) the cross-price elasticity of demand;
+          (c) the income elasticity of demand.
+          If income rises by 5%, calculate the 
+          corresponding percentage change in demand.
+          Would this good be classified as inferior,
+          normal or superior?
+          "]-->G["
+          Given the demand function
+          $Q = 1000 - 5P - P^2_A + 0.005Y^3$
+          where $P = 15$, $PA = 20$ and $Y = 100$,
+          find the income elasticity of demand and explain
+          why this is a superior good. Give your
+          answer correct to two decimal places.
+          "]
         </div>
         
       </div>
