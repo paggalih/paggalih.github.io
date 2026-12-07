@@ -1008,23 +1008,52 @@ graph TD
         <div class="section-title">
           <h2>Pertemuan 13</h2>
         </div>
-        <div class="trigger">
-<strong>1. Regresi Poisson (Si Kran yang Konsisten)</strong>
-          <br>Bayangkan sebuah kran air yang bocor dengan ritme yang sangat stabil. Setiap menit, rata-rata meneteskan 5 tetesan air. Kadang 4, kadang 6, tapi fluktuasinya sangat terukur.<br>Dalam statistik, kondisi ini disebut Ekkuidispersi ($E(Y) = Var(Y)$): Nilai rata-rata kejadian (Mean) sama dengan tingkat variasinya (Varians).<br>Model Poisson sangat cocok untuk kondisi ideal ini.<br>
-          <strong>2. Regresi Negative Binomial (Si Kran yang Rusak Parah)</strong>
-          <br>Sekarang bayangkan kran air di kamar mandi yang rusak parah. Kadang dalam satu menit tidak menetes sama sekali, tapi tiba-tiba di menit berikutnya langsung menyemburkan 20 tetes air sekaligus. Polanya tidak beraturan dan fluktuasinya liar.<br>Kondisi ini disebut Overdispersi ($Var(Y) > E(Y)$): Tingkat variasinya jauh lebih besar daripada nilai rata-ratanya.<br>Jika Anda memaksa menggunakan Poisson di sini, model Anda akan "buta" terhadap lonjakan liar ini. Negative Binomial hadir sebagai penyelamat dengan menambahkan parameter ekstra ($\alpha$) untuk menjinakkan keliaran varians tersebut.<br>
+        <div class="trigger text-center">
+          <a class="link-video" href="">Video#</a>
+
         </div>
         <div class="mermaid text-center">
 graph TD
-    A["Mulai: Identifikasi Data Cacah (Y >= 0)"] --> B["Uji Deskriptif: Hitung Rata-rata (Mean) & Varians Y"]
-    B --> C{"Apakah Varians > Mean?<br>'(Overdispersion)'"}
-    C -- "Tidak (Mean ≈ Varians)" --> D["Gunakan Model 'Regresi Poisson'"]
-    C -- "Ya (Varians > Mean)" --> E["Gunakan Model 'Negative Binomial'"]
-    D --> F["Estimasi Model di EViews<br>'(Count Options: Poisson)'"]
-    E --> G["Estimasi Model di EViews<br>'(Count Options: Neg. Binomial)'"]
-    F --> H["Evaluasi GofF: 'LR Statistic' & 'Signifikansi Koefisien'"]
-    G --> H
-    H --> I["Selesai: Interpretasi via 'Incident Rate Ratio (IRR)'"]
+    A["Practice Problem"] --> B["
+          Find and classify the stationary points 
+          of the function
+          $ f(x,y) = x^2 + 6y - 3y^2 + 10$
+          "]-->C["
+          A firm is a monopolistic producer of two 
+          goods G1 and G2. The prices are related to
+          quantities Q1 and Q2 according to the 
+          demand functions
+          $P_1 = 50 - Q_1$
+          $P_2 = 95 - 3Q_2$
+          If the total cost function is
+          $TC = Q^2_1 + 3Q_1Q_2 + Q^2_2$
+          show that the firm’s profit function is
+          $\pi = 50Q_1 - 2Q^2_1 - 95Q_2 - 4Q^2_2 - 3Q_1Q_2$
+          Hence find the values of $Q_1$ and $Q_2$ which
+          maximise $\pi$ and deduce the corresponding prices.
+          "]-->D["
+          A firm has the possibility of charging 
+          different prices in its domestic and foreign 
+          markets. The corresponding demand equations
+          are given by
+          $Q_1 = 300 - P_1$
+          $Q_2 = 400 − 2P_2$
+          The total cost function is 
+          $TC = 5000 + 100Q$
+          where $Q = Q_1 + Q_2$. Determine the prices
+          that the firm should charge to maximise
+          profit with price discrimination and 
+          calculate the value of this profit.
+          "]-->E["
+          Find the stationary point(s) and determine
+          whether it is maximum or minimum point.
+          $z = 2x^2 + y^2 - 12x - 8y + 50$
+          "]-->F["
+          A firm's profit function for the production
+          of two goods is given by
+          $\pi = 24Q_1 - Q_1^2 - Q_1Q_2 - 2Q_2^2 + 33Q_2 -43$
+          Find the output levels needed to maximise profit.
+          "]
         </div>
         
       </div>
