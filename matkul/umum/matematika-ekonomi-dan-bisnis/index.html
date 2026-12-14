@@ -1322,34 +1322,15 @@ graph TD
         <div class="section-title">
           <h2>Pertemuan 14</h2>
         </div>
-        <div class="trigger">
-          <h4>Analogi Singkat: "Suasana Hati yang Menular"</h4>
-          Bayangkan Volatilitas (ragam/variance error) itu seperti "Level Emosi Seseorang".
-          <br><br>
-          Kondisi Normal (Homoskedastisitas): Emosi seseorang stabil. Kadang senang sedikit, kadang sedih sedikit, tapi besoknya sudah lupa dan kembali normal.
-          <br><br>
-          ARCH (AutoRegressive Conditional Heteroskedasticity): Ini seperti orang yang pendendam. Jika kemarin ada masalah besar (shock/error besar), maka hari ini emosinya pasti tidak stabil (volatilitas tinggi). Emosi hari ini tergantung seberapa besar "masalah" kemarin.
-          <br><br>
-          GARCH (Generalized ARCH): Ini lebih kompleks. Emosi hari ini tidak hanya dipengaruhi oleh masalah kemarin (ARCH term), tapi juga oleh seberapa emosional dia kemarin (GARCH term). Jadi, jika dia punya riwayat emosional yang panjang, ketidakstabilan itu akan bertahan lama (persisten).
+        <div class="trigger text-center">
+          <a class="link-video" href="https://www.youtube.com/watch?v=XxHOLA1EeKk">Video</a>
+
         </div>
         <div class="mermaid text-center">
           flowchart TD
-          A[Mulai: Input Data Time Series] --> B[Uji Stasioneritas]
-          B -->|Harus Stasioner| C[Estimasi Model Mean ARMA/ARIMA]
-          C --> D[Uji Efek ARCH]
-          D -- Apakah ada Heteroskedastisitas? --> E{Ya, Lanjut}
-          E -->|Tidak| F[Cukup Pakai OLS/ARIMA Biasa]
-          E -->|Ya| G[Estimasi Model ARCH/GARCH]
-          G --> H[Pilih Orde Terbaik: AIC/SIC Terkecil]
-          H --> I[Uji Diagnostik: ARCH-LM Test]
-          I -- Masih ada efek ARCH? --> J{Cek Residual}
-          J -->|Masih Ada| G
-          J -->|Sudah Bersih| K[Interpretasi & Forecasting]
-          K --> L[Selesai]
-
-          style A fill:#f9f,stroke:#333,stroke-width:2px
-          style G fill:#bbf,stroke:#333,stroke-width:2px
-          style K fill:#bfb,stroke:#333,stroke-width:2px </div>
+          A[Practice Problem] --> B["
+          
+          "] </div>
 
       </div>
     </section>
